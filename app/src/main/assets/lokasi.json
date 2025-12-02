@@ -1,0 +1,142 @@
+[
+  {
+    "nama": "Kota Palangka Raya",
+    "kecamatan": [
+      { "nama": "Pahandut", "kode": "62.71.01.1003" },
+      { "nama": "Jekan Raya", "kode": "62.71.02.1001" },
+      { "nama": "Sabangau", "kode": "62.71.03.1001" },
+      { "nama": "Bukit Batu", "kode": "62.71.04.1001" },
+      { "nama": "Rakumpit", "kode": "62.71.05.1001" }
+    ]
+  },
+  {
+    "nama": "Kab. Kotawaringin Barat",
+    "kecamatan": [
+      { "nama": "Arut Selatan (Pangkalan Bun)", "kode": "62.01.02.1001" },
+      { "nama": "Kumai", "kode": "62.01.03.1001" },
+      { "nama": "Kotawaringin Lama", "kode": "62.01.01.1001" },
+      { "nama": "Arut Utara", "kode": "62.01.04.1001" },
+      { "nama": "Pangkalan Lada", "kode": "62.01.05.1001" }
+    ]
+  },
+  {
+    "nama": "Kab. Kotawaringin Timur",
+    "kecamatan": [
+      { "nama": "Mentawa Baru Ketapang (Sampit)", "kode": "62.02.10.1005" },
+      { "nama": "Baamang", "kode": "62.02.11.1001" },
+      { "nama": "Kota Besi", "kode": "62.02.01.1001" },
+      { "nama": "Cempaga", "kode": "62.02.02.1001" },
+      { "nama": "Parenggean", "kode": "62.02.05.1001" }
+    ]
+  },
+  {
+    "nama": "Kab. Kapuas",
+    "kecamatan": [
+      { "nama": "Selat (Kuala Kapuas)", "kode": "62.03.01.1001" },
+      { "nama": "Kapuas Hilir", "kode": "62.03.02.1001" },
+      { "nama": "Kapuas Timur", "kode": "62.03.04.1001" },
+      { "nama": "Kapuas Barat", "kode": "62.03.05.1001" },
+      { "nama": "Mantangai", "kode": "62.03.08.1001" }
+    ]
+  },
+  {
+    "nama": "Kab. Barito Selatan",
+    "kecamatan": [
+      { "nama": "Dusun Selatan (Buntok)", "kode": "62.04.02.1001" },
+      { "nama": "Dusun Utara", "kode": "62.04.03.1001" },
+      { "nama": "Jenamas", "kode": "62.04.01.1001" },
+      { "nama": "Karau Kuala", "kode": "62.04.04.1001" },
+      { "nama": "Gunung Bintang Awai", "kode": "62.04.05.1001" }
+    ]
+  },
+  {
+    "nama": "Kab. Barito Utara",
+    "kecamatan": [
+      { "nama": "Teweh Tengah (Muara Teweh)", "kode": "62.05.01.1001" },
+      { "nama": "Montallat", "kode": "62.05.02.1001" },
+      { "nama": "Gunung Timang", "kode": "62.05.03.1001" },
+      { "nama": "Lahei", "kode": "62.05.05.1001" },
+      { "nama": "Teweh Baru", "kode": "62.05.07.1001" }
+    ]
+  },
+  {
+    "nama": "Kab. Sukamara",
+    "kecamatan": [
+      { "nama": "Sukamara", "kode": "62.06.01.1001" },
+      { "nama": "Jelai", "kode": "62.06.02.1001" },
+      { "nama": "Balai Riam", "kode": "62.06.03.1001" },
+      { "nama": "Pantai Lunci", "kode": "62.06.04.1001" },
+      { "nama": "Permata Kecubung", "kode": "62.06.05.1001" }
+    ]
+  },
+  {
+    "nama": "Kab. Lamandau",
+    "kecamatan": [
+      { "nama": "Bulik (Nanga Bulik)", "kode": "62.07.01.1001" },
+      { "nama": "Lamandau", "kode": "62.07.02.1001" },
+      { "nama": "Delang", "kode": "62.07.03.1001" },
+      { "nama": "Sematu Jaya", "kode": "62.07.06.1001" },
+      { "nama": "Menthobi Raya", "kode": "62.07.05.1001" }
+    ]
+  },
+  {
+    "nama": "Kab. Seruyan",
+    "kecamatan": [
+      { "nama": "Seruyan Hilir (Kuala Pembuang)", "kode": "62.08.01.1001" },
+      { "nama": "Seruyan Tengah", "kode": "62.08.02.1001" },
+      { "nama": "Danau Sembuluh", "kode": "62.08.03.1001" },
+      { "nama": "Hanau", "kode": "62.08.04.1001" },
+      { "nama": "Seruyan Raya", "kode": "62.08.09.1001" }
+    ]
+  },
+  {
+    "nama": "Kab. Katingan",
+    "kecamatan": [
+      { "nama": "Katingan Hilir (Kasongan)", "kode": "62.09.02.1001" },
+      { "nama": "Katingan Tengah", "kode": "62.09.03.1001" },
+      { "nama": "Kamipang", "kode": "62.09.01.1001" },
+      { "nama": "Tewang Sangalang Garing", "kode": "62.09.05.1001" },
+      { "nama": "Pulau Malan", "kode": "62.09.06.1001" }
+    ]
+  },
+  {
+    "nama": "Kab. Pulang Pisau",
+    "kecamatan": [
+      { "nama": "Kahayan Hilir", "kode": "62.10.02.1001" },
+      { "nama": "Kahayan Tengah", "kode": "62.10.04.1001" },
+      { "nama": "Pandih Batu", "kode": "62.10.01.1001" },
+      { "nama": "Maliku", "kode": "62.10.03.1001" },
+      { "nama": "Jabiren Raya", "kode": "62.10.07.1001" }
+    ]
+  },
+  {
+    "nama": "Kab. Gunung Mas",
+    "kecamatan": [
+      { "nama": "Kurun (Kuala Kurun)", "kode": "62.11.02.1001" },
+      { "nama": "Tewah", "kode": "62.11.05.1001" },
+      { "nama": "Kahayan Hulu Utara", "kode": "62.11.06.1001" },
+      { "nama": "Sepang", "kode": "62.11.01.1001" },
+      { "nama": "Manuhing", "kode": "62.11.04.1001" }
+    ]
+  },
+  {
+    "nama": "Kab. Barito Timur",
+    "kecamatan": [
+      { "nama": "Dusun Timur (Tamiang Layang)", "kode": "62.12.03.1001" },
+      { "nama": "Benua Lima", "kode": "62.12.02.1001" },
+      { "nama": "Dusun Tengah", "kode": "62.12.01.1001" },
+      { "nama": "Pematang Karau", "kode": "62.12.04.1001" },
+      { "nama": "Awang", "kode": "62.12.06.1001" }
+    ]
+  },
+  {
+    "nama": "Kab. Murung Raya",
+    "kecamatan": [
+      { "nama": "Murung (Puruk Cahu)", "kode": "62.13.03.1001" },
+      { "nama": "Tanah Siang", "kode": "62.13.01.1001" },
+      { "nama": "Laung Tuhup", "kode": "62.13.02.1001" },
+      { "nama": "Permata Intan", "kode": "62.13.04.1001" },
+      { "nama": "Sumber Barito", "kode": "62.13.05.1001" }
+    ]
+  }
+]
